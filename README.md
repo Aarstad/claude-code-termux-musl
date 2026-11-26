@@ -15,7 +15,7 @@ Lite, running Termux. Your numbers will differ; the ratios should not.)
 
 ```
 $ claude-musl --version
-2.1.274 (Claude Code)
+2.1.332 (Claude Code)
 ```
 
 ## Why this exists
